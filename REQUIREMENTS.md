@@ -12,10 +12,17 @@ The first product is for one person managing their own job search. It should let
 | REQ-04 | Track next actions and interviews | A seeker can set, reschedule, and complete a dated next action, and log multiple interview rounds with date, time, and time zone. The overview shows overdue actions and upcoming actions and interviews. |
 | REQ-05 | Find and review applications | A seeker can see company, role, stage, and next action at a glance, search by company or role, filter by stage, and retrieve archived records. |
 | REQ-06 | Protect and manage search data | Records persist across sessions and are private to the seeker. The seeker can export their records, notes, contacts, and activity in a documented format and permanently delete a selected opportunity after confirmation. |
+| REQ-07 | Record application and interview questions | The seeker can save a question and an initial answer, then reopen the pair to review or edit it. The seeker can associate a question with an application and, when relevant, an interview round. |
+| REQ-08 | Find saved questions by approximate wording | The seeker can search across saved question text. Exact matches, partial wording, and common typos surface the relevant questions. Each result shows enough application or interview context to distinguish similar questions. |
+| REQ-09 | Generate an AI response suggestion | The seeker can request and preview a proposed rewrite based on the question and current saved answer. The suggestion should preserve the seeker's factual claims and avoid inventing experience, qualifications, or results. A generation failure leaves the saved answer intact and the seeker can retry. |
+| REQ-10 | Replace the saved answer with the AI suggestion | The seeker can explicitly apply the previewed suggestion to replace the current saved answer. Dismissing the suggestion preserves the existing answer. |
+| REQ-11 | Edit an answer after applying an AI suggestion | The seeker can reopen and edit the replacement answer, save their changes, and see the edited version on reopening. |
 
-## Release acceptance scenario
+## Release acceptance scenarios
 
 Using example data, save a role, add a second opening at the same company, and record an application already in progress. Move it to Interviewing, log two rounds in different time zones, and complete a follow-up from the overview. Reopen the tracker, find the record by company and stage, and verify the history and export. Archive the role and verify it can be found again.
+
+Save one application question and one interview question with initial answers. Find the interview question using a partial query with a typo. Request an AI rewrite, dismiss it, and confirm the initial answer is still saved. Request another rewrite, explicitly apply it, then edit and save the new answer. Reopen the question and verify that the edited answer is current.
 
 ## Decisions for scope review
 
@@ -23,6 +30,7 @@ Using example data, save a role, add a second opening at the same company, and r
 - Are in-app due dates enough for launch, or do reminders need to reach the seeker through email, push, or a calendar?
 - Does launch need import from an existing spreadsheet? Which fields and stages need to come across?
 - Which stages and optional fields match how the first users actually track applications?
+- Which AI provider and data-handling terms are acceptable for generating suggestions from a seeker's question and answer?
 
 ## Later product and service candidates
 
