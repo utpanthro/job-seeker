@@ -17,12 +17,13 @@ The first product is for one person managing their own job search. It should let
 | REQ-09 | Generate an AI response suggestion | The seeker can request and preview a proposed rewrite based on the question and current saved answer. The suggestion should preserve the seeker's factual claims and avoid inventing experience, qualifications, or results. A generation failure leaves the saved answer intact and the seeker can retry. |
 | REQ-10 | Replace the saved answer with the AI suggestion | The seeker can explicitly apply the previewed suggestion to replace the current saved answer. Dismissing the suggestion preserves the existing answer. |
 | REQ-11 | Edit an answer after applying an AI suggestion | The seeker can reopen and edit the replacement answer, save their changes, and see the edited version on reopening. |
+| REQ-12 | View and restore answer versions | For each answer, the seeker can see the original saved answer, every applied AI rewrite, subsequent saved edits, and restorations. The history shows each version's text, save date and time, and how it was created, and identifies the current version. The seeker can restore any earlier version as a new current version while keeping the full history available. |
 
 ## Release acceptance scenarios
 
 Using example data, save a role, add a second opening at the same company, and record an application already in progress. Move it to Interviewing, log two rounds in different time zones, and complete a follow-up from the overview. Reopen the tracker, find the record by company and stage, and verify the history and export. Archive the role and verify it can be found again.
 
-Save one application question and one interview question with initial answers. Find the interview question using a partial query with a typo. Request an AI rewrite, dismiss it, and confirm the initial answer is still saved. Request another rewrite, explicitly apply it, then edit and save the new answer. Reopen the question and verify that the edited answer is current.
+Save one application question and one interview question with initial answers. Find the interview question using a partial query with a typo. Request an AI rewrite, dismiss it, and confirm the initial answer is still saved. Request another rewrite, explicitly apply it, then edit and save the new answer. Reopen the question and verify that the edited answer is current. Open its history and review the original answer, the applied AI rewrite, and the saved edit. Restore the original and reopen the question. Verify that the restored text is current and that the AI rewrite and later edit can still be viewed and restored.
 
 ## Decisions for scope review
 
